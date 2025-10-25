@@ -1,4 +1,4 @@
-# WhatsApp Chat Analyzer
+# Online Chat Analzer Using Social Media
 
 > Visualize and analyze your WhatsApp group chats with beautiful, interactive dashboards.
 
