@@ -1,0 +1,22 @@
+# Virtual environments
+.venv/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints
+
+# Pytest cache
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Environment files
+.env
+
+# Logs
+*.log
