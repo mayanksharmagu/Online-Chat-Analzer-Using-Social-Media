@@ -128,10 +128,4 @@ When contributing, please:
 
 ---
 
-## License and contact
-
-This project is provided as-is. Add your preferred license before publishing. If you'd like help polishing the repo for GitHub (badges, CI), I can create a `requirements.txt`, a simple GitHub Actions CI that runs lint/tests, or a `LICENSE` file.
-
----
-
 Enjoy analyzing your group chats — and tell better stories with data! 🎯
